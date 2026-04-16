@@ -1,0 +1,22 @@
+{
+  "name": "test-ts-morph-discovery",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "1.19.14",
+    "@mikro-orm/core": "7.0.11",
+    "@mikro-orm/decorators": "7.0.11",
+    "@mikro-orm/reflection": "7.0.11",
+    "@mikro-orm/sqlite": "7.0.11",
+    "hono": "4.12.14"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.2",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,14 +1,10 @@
 import { serve } from '@hono/node-server'
 import { Hono } from 'hono'
-import { TsMorphMetadataProvider } from "@mikro-orm/reflection"
 import { Hello } from "./entities/Hello.entity.js"
-import { MikroORM } from "@mikro-orm/sqlite"
+import { MikroORM, SqliteDriver } from "@mikro-orm/sqlite"
+import config from "./mikro-orm.config.js"
 
-const orm = await MikroORM.init({
-  metadataProvider: TsMorphMetadataProvider,
-  entities: [Hello],
-  dbName: ':memory:',
-});
+export const orm = await MikroORM.init<SqliteDriver>(config)
 
 await orm.schema.create()
 

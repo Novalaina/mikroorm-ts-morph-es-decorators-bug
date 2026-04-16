@@ -13,7 +13,8 @@
     "jsxImportSource": "hono/jsx",
     "outDir": "./dist",
     "declaration": true,
-    "experimentalDecorators": false
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": false
   },
   "exclude": ["node_modules", "dist"]
 }
